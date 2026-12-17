@@ -15,7 +15,7 @@ MESSAGE = "This script is protected. Source code is encrypted and locked."
 PROTECTED_LOADER = "https://cdn.luaprotect.dev/u/dff02f/FcR0fQg8a8O2EsrY"
 # --------------------
 
-BASE_URL = os.environ.get("PUBLIC_URL", "https://your-app.onrender.com")
+BASE_URL = os.environ.get("PUBLIC_URL", "https://rushan-app.onrender.com")
 
 PAGE = r"""<!doctype html>
 <html lang="en"><head>
