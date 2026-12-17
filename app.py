@@ -12,7 +12,7 @@ DEV = "RUSHAN"  # leave as "" to hide the developer name
 MESSAGE = "This script is protected. Source code is encrypted and locked."
 
 # Paste your real LuaProtect loader link here:
-PROTECTED_LOADER = "https://cdn.luaprotect.dev/u/XXXXXX/YYYYYYYY"
+PROTECTED_LOADER = "https://cdn.luaprotect.dev/u/dff02f/FcR0fQg8a8O2EsrY"
 # --------------------
 
 BASE_URL = os.environ.get("PUBLIC_URL", "https://your-app.onrender.com")
